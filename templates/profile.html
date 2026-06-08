@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% block title %}Profile{% endblock title %}
+{% block body %}
+
+
+
+<div class="bg-lg text-black py-4 mb-4 bg-light">
+    <div class="container text-center">
+        <h2>👤 User Profile</h2>
+        <p class="mb-0">Manage your account details</p>
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-7">
+
+            <!-- Profile Card -->
+            <div class="card shadow border-0">
+
+                <div class="card-body p-4 text-center">
+
+                    <!-- Avatar -->
+                    <div class="mb-3">
+                        <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center mx-auto"
+                             style="width:90px;height:90px;font-size:40px;">
+                            {{ user.username|first|upper }}
+                        </div>
+                    </div>
+
+                    <h3 class="mb-1">{{ user.username }}</h3>
+                    <p class="text-muted">{{ user.email }}</p>
+
+                    <hr>
+
+                    <!-- Info -->
+                    <div class="text-start">
+
+                        <div class="d-flex justify-content-between border-bottom py-2">
+                            <span><b>Username</b></span>
+                            <span>{{ user.username }}</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between border-bottom py-2">
+                            <span><b>Email</b></span>
+                            <span>{{ user.email }}</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between border-bottom py-2">
+                            <span><b>Joined Date</b></span>
+                            <span>{{ user.date_joined|date:"M d, Y" }}</span>
+                        </div>
+
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="mt-4 d-flex gap-2 justify-content-center">
+
+                        <a href="/my_orders" class="btn btn-primary">
+                            📦 My Orders
+                        </a>
+
+                        <a href="/" class="btn btn-success">
+                            🏠 Home
+                        </a>
+
+                        <a href="/logout" class="btn btn-danger">
+                            🚪 Logout
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+{% endblock body %}

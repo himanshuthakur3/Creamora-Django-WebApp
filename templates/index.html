@@ -1,0 +1,284 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock title %}
+
+{% block body %}
+<div class="container-fluid px-0">
+  <div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="static/icecream.jpg" class="d-block w-100" alt="..." width="1000" height='700'>
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Delicious Ice Cream for Every Moment</h5>
+          <p>Enjoy rich, creamy, and refreshing ice creams made with premium ingredients and unforgettable flavors.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="static/icon.jpg" class="d-block w-100" alt="..." width="1000" height='700'>
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Taste the Sweetness of Happiness</h5>
+          <p>Discover our collection of handcrafted ice creams, from classic vanilla to exotic fruit flavors..</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="/static/ice2.avif" class="d-block w-100" alt="..." width="1000" height='700'>
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Welcome to Ice Cream Paradise</h5>
+          <p>Freshly made ice creams, sundaes, and desserts to satisfy every craving.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <div class="container my-3">
+    <h2 class="my-4 text-center">Select from our range of Icecream</h2>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="/static/card1.jpg" class="card-img-top" alt="Ice Cream" style="height:225px; object-fit:cover;">
+          <div class="card-body">
+            <p class="card-text">Rich and creamy chocolate ice cream made with premium cocoa. A perfect treat for every
+              chocolate lover.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="container text-center">
+                <form method="POST" action="/add_to_cart">
+                  {% csrf_token %}
+
+                  <input type="hidden" name="product_name" value="Chocolate Ice Cream">
+
+                  <input type="hidden" name="price" value="120">
+
+                  <button class="btn btn-success">
+                    Add To Cart
+                  </button>
+                </form>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="/static/card2.jpg" class="card-img-top" alt="Ice Cream" style="height:225px; object-fit:cover;">
+          <div class="card-body">
+            <p class="card-text">Classic vanilla ice cream with a smooth texture and delicious flavor. Made with the
+              finest vanilla beans for a rich and creamy experience.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="container text-center">
+                <form method="POST" action="/add_to_cart">
+                  {% csrf_token %}
+
+                  <input type="hidden" name="product_name" value="Chocolate Ice Cream">
+
+                  <input type="hidden" name="price" value="120">
+
+                  <button class="btn btn-success">
+                    Add To Cart
+                  </button>
+                </form>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="/static/card3.jpg" class="card-img-top" alt="Ice Cream" style="height:225px; object-fit:cover;">
+          <div class="card-body">
+            <p class="card-text">Fresh strawberry ice cream bursting with fruity sweetness and creamy goodness. A
+              refreshing delight for all ages.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="container text-center">
+                <form method="POST" action="/add_to_cart">
+                  {% csrf_token %}
+
+                  <input type="hidden" name="product_name" value="Chocolate Ice Cream">
+
+                  <input type="hidden" name="price" value="120">
+
+                  <button class="btn btn-success">
+                    Add To Cart
+                  </button>
+                </form>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="/static/card4.jpg" class="card-img-top" alt="Ice Cream" style="height:225px; object-fit:cover;">
+          <div class="card-body">
+            <p class="card-text">Made from juicy ripe mangoes, offering a refreshing tropical taste. A delightful treat
+              that captures the essence of summer.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="container text-center">
+                <form method="POST" action="/add_to_cart">
+                  {% csrf_token %}
+
+                  <input type="hidden" name="product_name" value="Chocolate Ice Cream">
+
+                  <input type="hidden" name="price" value="120">
+
+                  <button class="btn btn-success">
+                    Add To Cart
+                  </button>
+                </form>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="/static/card5.jpg" class="card-img-top" alt="Ice Cream" style="height:225px; object-fit:cover;">
+          <div class="card-body">
+            <p class="card-text">Crunchy butterscotch bits blended into rich and creamy ice cream. Every bite is full of
+              sweetness and crunch.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="container text-center">
+                <form method="POST" action="/add_to_cart">
+                  {% csrf_token %}
+
+                  <input type="hidden" name="product_name" value="Chocolate Ice Cream">
+
+                  <input type="hidden" name="price" value="120">
+
+                  <button class="btn btn-success">
+                    Add To Cart
+                  </button>
+                </form>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="/static/card6.jpg" class="card-img-top" alt="Ice Cream" style="height:225px; object-fit:cover;">
+          <div class="card-body">
+            <p class="card-text">Creamy vanilla ice cream loaded with crunchy chocolate cookie pieces. A timeless
+              favorite for cookie lovers.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="container text-center">
+                <form method="POST" action="/add_to_cart">
+                  {% csrf_token %}
+
+                  <input type="hidden" name="product_name" value="Chocolate Ice Cream">
+
+                  <input type="hidden" name="price" value="120">
+
+                  <button class="btn btn-success">
+                    Add To Cart
+                  </button>
+                </form>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="/static/card7.jpg" class="card-img-top" alt="Ice Cream" style="height:225px; object-fit:cover;">
+          <div class="card-body">
+            <p class="card-text">Refreshing mint ice cream mixed with rich chocolate chips for a cool treat. Enjoy a
+              burst of freshness in every bite.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="container text-center">
+                <form method="POST" action="/add_to_cart">
+                  {% csrf_token %}
+
+                  <input type="hidden" name="product_name" value="Chocolate Ice Cream">
+
+                  <input type="hidden" name="price" value="120">
+
+                  <button class="btn btn-success">
+                    Add To Cart
+                  </button>
+                </form>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="/static/card8.jpg" class="card-img-top" alt="Ice Cream" style="height:225px; object-fit:cover;">
+          </text>
+          </svg>
+          <div class="card-body">
+            <p class="card-text">A colorful mix of flavors and toppings that brings joy to every bite. Perfect for
+              celebrations and special moments.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="container text-center">
+                <form method="POST" action="/add_to_cart">
+                  {% csrf_token %}
+
+                  <input type="hidden" name="product_name" value="Chocolate Ice Cream">
+
+                  <input type="hidden" name="price" value="120">
+
+                  <button class="btn btn-success">
+                    Add To Cart
+                  </button>
+                </form>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card shadow-sm">
+          <img src="/static/card9.jpg" class="card-img-top" alt="Ice Cream" style="height:225px; object-fit:cover;">
+          <div class="card-body">
+            <p class="card-text"> A perfect blend of sweet and tangy black currant flavors in every scoop. Crafted to
+              deliver a refreshing and fruity experience.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="container text-center">
+                <form method="POST" action="/add_to_cart">
+                  {% csrf_token %}
+
+                  <input type="hidden" name="product_name" value="Mango flavor Ice Cream">
+
+                  <input type="hidden" name="price" value="120">
+
+                  <button class="btn btn-success">
+                    Add To Cart
+                  </button>
+                </form>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  {% endblock body %}

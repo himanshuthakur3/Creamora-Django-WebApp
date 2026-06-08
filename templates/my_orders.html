@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block title %}My orders{% endblock title %}
+{% block body %}
+
+
+
+<div class="bg-lg text-black py-4 mb-4 bg-light">
+    <div class="container text-center">
+        <h2>📦 My Orders</h2>
+        <p class="mb-0">Track your ice cream orders</p>
+    </div>
+</div>
+
+<div class="container">
+
+    {% if orders %}
+
+    <div class="row">
+
+        {% for order in orders %}
+        <div class="col-md-6 mb-4">
+
+            <div class="card shadow border-0">
+
+                <div class="card-header bg-primary text-white">
+                    Order #{{ order.id }}
+                </div>
+
+                <div class="card-body">
+
+                    <h5 class="card-title">🍦 {{ order.flavor }}</h5>
+
+                    <p class="card-text mb-1">
+                        <b>Quantity:</b> {{ order.quantity }}
+                    </p>
+
+                    <p class="card-text mb-1">
+                        <b>Address:</b> {{ order.address }}
+                    </p>
+
+                    <p class="card-text text-muted">
+                        🕒 {{ order.created_at }}
+                    </p>
+
+                </div>
+
+                <div class="card-footer bg-light">
+
+                    <span class="badge bg-success">
+                        Order Placed
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+        {% endfor %}
+
+    </div>
+
+    {% else %}
+
+    <!-- Empty State -->
+    <div class="text-center py-5">
+
+        <h3>😢 No Orders Yet</h3>
+        <p class="text-muted">Start ordering your favorite ice cream</p>
+
+        <a href="/" class="btn btn-primary">
+            🍦 Start Shopping
+        </a>
+
+    </div>
+
+    {% endif %}
+
+</div>
+
+{% endblock body %}
